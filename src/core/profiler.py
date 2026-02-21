@@ -2,10 +2,12 @@ from clang.cindex import Index, Cursor
 from abc import ABC, abstractmethod
 
 
-# Change my return type to something!
 class Checker(ABC):
+    """Implement me for each 'type' of checking you want to perform."""
+
     @abstractmethod
     def run(self, node: Cursor) -> None:
+        """Run is ran on each node, so implement your node.kind check and relevant code here."""
         pass
 
 

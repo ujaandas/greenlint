@@ -15,6 +15,8 @@
         devShells.default = pkgs.mkShell {
           buildInputs = with pkgs; [
             uv
+            clang-tools
+            cppcheck
           ];
         };
       }

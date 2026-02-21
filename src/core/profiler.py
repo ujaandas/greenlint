@@ -7,7 +7,7 @@ class Checker(ABC):
 
     @abstractmethod
     def run(self, node: Cursor) -> None:
-        """Run is ran on each node, so implement your node.kind check and relevant code here."""
+        """Run is ran on each node where condition is true, so implement your node.kind check and relevant code here."""
         pass
 
 
